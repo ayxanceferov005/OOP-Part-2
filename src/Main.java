@@ -1,14 +1,15 @@
 public class Main {
     public static void main(String[] args) {
 
-        Test[] testler = {
-                new UITest(),
-                new APITest(),
-                new DBTest()
-        };
+        Depozit d = new Depozit();
+        Kredit k = new Kredit();
 
-        for (Test test : testler) {
-            test.icraEt();
-        }
+        d.balansGoster();
+        d.faizHesabla();
+
+        System.out.println();
+
+        k.balansGoster();
+        k.faizHesabla();
     }
 }
