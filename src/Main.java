@@ -1,9 +1,12 @@
 public class Main {
     public static void main(String[] args) {
 
-        FaylMenecer fm = new FaylMenecer();
+        PDFSened pdf = new PDFSened("Diplom işi");
+        pdf.capEt();
 
-        fm.yukle();
-        fm.endir();
+        System.out.println();
+
+        WordSened word = new WordSened("Asan imza kodları");
+        word.capEt();
     }
 }

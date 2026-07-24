@@ -1,3 +1,0 @@
-interface Yuklene {
-    void yukle();
-}

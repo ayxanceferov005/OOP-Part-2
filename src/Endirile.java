@@ -1,3 +1,0 @@
-interface Endirile {
-    void endir();
-}
