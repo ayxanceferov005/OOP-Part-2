@@ -1,9 +1,17 @@
 public class Main {
-    public static void  main(String[] args) {
+    public static void main(String[] args) {
 
-        Menecer menecer = new Menecer("Cucurella", 32);
+        Bildiris b = new Bildiris();
+        EmailBildiris e = new EmailBildiris();
+        TeciliEmailBildiris t = new TeciliEmailBildiris();
 
-        menecer.melumatGoster();
+        System.out.println("Bildiriş");
+        b.gonder();
 
+        System.out.println("\nEmail Bildirişi");
+        e.gonder();
+
+        System.out.println("\nTəcili Email Bildirişi");
+        t.gonder();
     }
 }
